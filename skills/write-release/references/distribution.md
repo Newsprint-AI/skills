@@ -148,34 +148,34 @@ answer for the user.
       disclosure rules? Then stop: see "When a paid wire is worth it". You
       draft only, and IR or legal does every check and choice here.
 
-## Services, with indicative prices
+## Services
 
 For a listed company, this section is for IR or legal only. Do not use it to
 pick a service for them.
 
-Prices below are as published in October 2026. They change often. **Check
-current prices on the service's own site before you quote one.** Each list is
-alphabetical, not a ranking. "Quote only" means the service does not publish a
-price.
+Prices change often, so this list gives none. **Check current prices on the
+service's own site before you quote one.** The Price column says only whether
+the service publishes its prices, as of October 2026. "Quote only" means the
+service does not publish a price. Each list is alphabetical, not a ranking.
 
 **Mainly newswire circuits**
 
-| Service | Published price, October 2026 | Notes |
+| Service | Price | Notes |
 |---|---|---|
-| ACCESS Newswire | $475 to $1,205 a release on its order page (its home page says prices start at $415); international by quote | Unlimited words. Self-serve order page. |
-| Business Wire | From $475 for 400 words, U.S. local. Regional and national prices not published; international priced by market | Extra words billed per 100. On the FCA's Primary Information Provider list (March 2026) as Business Wire Europe Ltd. |
+| ACCESS Newswire | Published per release on its order page; international by quote | Unlimited words. Self-serve order page. |
+| Business Wire | Published for U.S. local releases, by length; regional and national prices not published; international priced by market | Extra words billed per 100. On the FCA's Primary Information Provider list (March 2026) as Business Wire Europe Ltd. |
 | GlobeNewswire | Quote only | Account approval first. On the FCA's Primary Information Provider list (March 2026) as GlobeNewswire UK Limited. |
-| PR Newswire | Quote only on its site. Cision's 2024 price guide listed U.S. national at $1,020 for 400 words, plus a $305 annual membership | Extra words billed per 100. On the FCA's Primary Information Provider list (March 2026) as Cision Group Ltd (service name: Disclose PR Newswire). |
+| PR Newswire | Quote only on its site; an annual membership applies (Cision's 2024 price guide) | Extra words billed per 100. On the FCA's Primary Information Provider list (March 2026) as Cision Group Ltd (service name: Disclose PR Newswire). |
 
 **Mainly syndication networks**
 
-| Service | Published price, October 2026 | Notes |
+| Service | Price | Notes |
 |---|---|---|
-| EIN Presswire | $149 for one release; lower per release in packs | Web submission only. Links are `nofollow`. |
-| Newsworthy.ai | $129 a release; premium outlets cost extra | |
-| Newswire.com | $399 to $965 a release | Unlimited words. Owned by ACCESS Newswire. |
-| Press Ranger | $299 or $399 a release | Guaranteed-placement network. |
-| PRWeb | $120 to $480 a release | Owned by Cision. Fees are nonrefundable. |
+| EIN Presswire | Published per release, and for packs of releases | Web submission only. Links are `nofollow`. |
+| Newsworthy.ai | Published per release; premium outlets cost extra | |
+| Newswire.com | Published per release | Unlimited words. Owned by ACCESS Newswire. |
+| Press Ranger | Published per release | Guaranteed-placement network. |
+| PRWeb | Published per release | Owned by Cision. Fees are nonrefundable. |
 
 Several PR suites also sell distribution inside a subscription, usually by
 quote. Meltwater and Muck Rack resell GlobeNewswire. Cision sells PR Newswire.
@@ -247,8 +247,8 @@ is alphabetical.
 
 | Service | What the tool can do | How payment works | Since | Who runs it |
 |---|---|---|---|---|
-| Agent Press Wire | MCP server and HTTP API. Gives a quote and a `confirm_token`. The paid call then writes its own release from a product URL and sends it, so nobody sees the final text first. Use it for a quote only (see the approval rule) | The MCP server pays in USDC over the x402 protocol on the Base network. Its terms also allow card through Stripe. The server's spend cap defaults to $0, which means quote only | Code repository created Oct. 4, 2026 | A sole proprietor, per its terms |
-| LivePublicator | MCP server. Publishes on LivePublicator's own site after a preview. The agent sets a `confirm` flag, which is not the user's approval | Prepaid credits, 1 per release | Code repository created Oct. 17, 2026 | Buzz Dealer (Cyprus) Ltd, per its terms |
+| Agent Press Wire | MCP server and HTTP API. Gives a quote and a `confirm_token`. The paid call then writes its own release from a product URL and sends it, so nobody sees the final text first. Use it for a quote only (see the approval rule) | The MCP server pays in USDC over the x402 protocol on the Base network. Its terms also allow card through Stripe. The server's spend cap defaults to zero, which means quote only | Code repository created Oct. 4, 2026 | A sole proprietor, per its terms |
+| LivePublicator | MCP server. Publishes on LivePublicator's own site after a preview. The agent sets a `confirm` flag, which is not the user's approval | Prepaid credits, spent per release | Code repository created Oct. 17, 2026 | Buzz Dealer (Cyprus) Ltd, per its terms |
 | Notified (GlobeNewswire) | MCP beta for eligible North American clients, in Microsoft Teams and Copilot first. Drafting, optimization and reporting. Distribution comes "in a future release" | Not stated | Beta opened Oct. 21, 2026 | Notified, Equiniti's market engagement business |
 | Online.PR | MCP server. Places a package order and returns a Stripe payment link. Can also post to Online.PR's own newsroom after email verification | A person pays at the Stripe link | npm package first published March 26, 2026 | "Online PR Foundation"; no legal entity named |
 | Press Ranger | MCP server. Drafts, edits and reports. Its docs say it "can't publish or send a press release to distribution" | A person publishes and pays in the web app | MCP server launched July 9, 2026 | Press Ranger |
@@ -261,18 +261,20 @@ Give the user a short plan, not a sales pitch:
 1. The newsroom and direct-pitch plan above.
 2. Whether a paid wire fits their news, and which of the three reasons applies.
 3. If one fits: the kind of product (newswire circuit or syndication network),
-   the services in the price tables above that fit the user's region, audience,
-   and budget, their published prices, and the checks to run before paying.
+   the services in the tables above that fit the user's region, audience, and
+   budget, a note to check current prices on each service's own site, and the
+   checks to run before paying.
 
 Do not sign up, submit, or pay for the user.
 
 ## Sources
 
-Prices and features were read on Oct. 21, 2026, on each service's own site,
-with these exceptions. PR Newswire's figures come from Cision's
+Features, and whether each service publishes its prices, were read on Oct. 21,
+2026, on each service's own site, with these exceptions. PR Newswire's annual
+membership comes from Cision's
 [2024 domestic price guide](https://cdn.ymaws.com/www.ibpa-online.org/resource/resmgr/PR_Newswire_2024_Domestic_Pr.pdf),
 a PDF hosted by the Independent Book Publishers Association. ACCESS Newswire's
-site blocked our reader, so its prices come from Internet Archive copies of its
+site blocked our reader, so its facts come from Internet Archive copies of its
 order page (Oct. 3, 2026) and home page (Oct. 17, 2026). The fact that Meltwater
 and Muck Rack resell GlobeNewswire comes from their own product pages and
 announcements. The rules and studies:
